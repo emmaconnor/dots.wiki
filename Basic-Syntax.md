@@ -4,7 +4,7 @@ There are eight commands:
 RIGHT (000), LEFT (001), INC (010), DEC (011), LOOP_START (100), LOOP_END (101), GETC (110), PUTC (111)
 Currently, the RIGHT command doesn't work.
 
-For this tutorial, we will learn about the INC, DEC, and PUTC commands.
+For this tutorial, we will learn about the INC, DEC, RIGHT, LEFT, GETC, and PUTC commands.
 
 Before we get to that, we must learn about pointers.
 
@@ -59,3 +59,15 @@ would change to:
 `| P`
 
 Note: if the pointer is at position 0, then you cannot move it left.
+
+Dec (011): Decrements (subtracts 1) the number in front of the pointer.
+
+`0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ...`
+
+`P`
+
+would change to:
+
+`-1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ....`
+
+`P`
