@@ -43,3 +43,19 @@ would change to:
 `0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ....`
 
 `| P`
+
+Note that if the pointer is at position 29999 (if the starting position is 0), then you cannot move right anymore.
+
+LEFT (001): Moves the pointer one backward
+
+`0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ...`
+
+`| | P`
+
+would change to:
+
+`0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ....`
+
+`| P`
+
+Note: if the pointer is at position 0, then you cannot move it left.
